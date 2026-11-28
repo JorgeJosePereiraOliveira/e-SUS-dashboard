@@ -13,5 +13,5 @@ plotly==5.8.2
 kaleido==0.2.1
 pandas==1.5.1
 libsass==0.21.0
-pyjwt==2.5.0
+pyjwt==2.15.0
 bcrypt==4.0.1
